@@ -1,0 +1,16 @@
+O 23 Branson Darryl
+O 25 Lewis Lexi
+O 32 Leone Sacha
+O 39 Khan Parvati
+O 40 Davis Valerie
+D 23 0 100000
+T 23 0 25 7 5000
+T 23 0 40 5 3500
+T 23 0 32 1 10000
+W 23 0 50000
+D 23 1 1000000
+W 23 0 100000
+W 23 0 10000000
+H 23
+F 23 0
+O 23 Mark Bezos

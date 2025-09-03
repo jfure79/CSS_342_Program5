@@ -1,0 +1,20 @@
+O -1000 Thompson Frank
+O 2400 Thompson Frank
+O 1111 Garfield Laura
+O 1234 Hatcher Bobby
+O 1000 Baker Tanya
+O 3400 Reyes Marcus
+D 1000 4 1000
+W 3400 0 100
+T 1111 0 1234 0 100
+T 3400 1 2400 2 100
+W 1000 4 10000
+T 1000 4 3400 0 72
+T 2400 0 1111 0 -100
+W 4500 3 7000
+D 1000 0 -700
+O 7000 Hayfield Curtis
+O 6300 Daytona Jackie
+O 2300 Villa Robert
+H 1000
+H 2400
